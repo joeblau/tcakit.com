@@ -8,8 +8,8 @@
     "start": "next start"
   },
   "dependencies": {
-    "@octokit/graphql": "^4.5.9",
-    "next": "10.0.5",
+    "@octokit/graphql": "^9.0.3",
+    "next": "15.5.18",
     "react": "^16.6.3",
     "react-dom": "^16.6.3",
     "shards-react": "^1.0.3"
